@@ -6,3 +6,11 @@
 
 -- const 1 (1 `div` 0)
 
+-- main :: IO()
+-- main = do
+--     putStrLn "What is your name?"
+--     name <- getLine
+--     putStrLn ("Hello, " ++ name ++ "!")
+
+f :: (Num a) => a -> a
+f x = (2 * (x ^ 2)) + (3 * x) - 5
