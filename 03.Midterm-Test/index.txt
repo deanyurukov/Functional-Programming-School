@@ -1,0 +1,3 @@
+01. What is imperative and declarative programming?
+02. What are variables?
+03. What is lazy execution?
