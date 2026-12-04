@@ -12,5 +12,12 @@
 --     name <- getLine
 --     putStrLn ("Hello, " ++ name ++ "!")
 
-f :: (Num a) => a -> a
-f x = (2 * (x ^ 2)) + (3 * x) - 5
+-- f :: (Num a) => a -> a
+-- f x = (2 * (x ^ 2)) + (3 * x) - 5
+
+-- g :: (Num a) => a -> a
+-- g x = ((- (x ^ 2)) + (4 * x) + 1)
+
+-- heron :: (Num a) => a -> a -> a -> a
+-- heron a b c = 
+--     let p = (a + b + c) in (p * (p - a) * (p - b) * (p - c))
